@@ -1,0 +1,70 @@
+# AI智能问答系统配置示例
+# 复制此文件为 config.yaml 并修改实际配置
+
+# 服务器配置
+server:
+  port: 8080
+  mode: "debug"
+  read_timeout: 30
+  write_timeout: 30
+
+# 数据库配置
+database:
+  mysql:
+    host: "localhost"
+    port: 3306
+    user: "root"
+    password: "your-mysql-password"
+    dbname: "ai_qa_system"
+    max_idle_conns: 10
+    max_open_conns: 100
+    conn_max_lifetime: 3600
+
+  redis:
+    host: "localhost"
+    port: 6379
+    password: ""
+    db: 0
+    pool_size: 100
+
+# AI配置 - 需要OpenAI API密钥
+ai:
+  openai:
+    api_key: "your-openai-api-key-here"
+    model: "gpt-3.5-turbo"
+    temperature: 0.7
+    max_tokens: 1000
+
+  embedding:
+    model: "text-embedding-ada-002"
+
+# 向量数据库配置
+vector_db:
+  milvus:
+    host: "localhost"
+    port: 19530
+    collection_name: "documents"
+
+# 日志配置
+log:
+  level: "info"
+  path: "./logs"
+  max_size: 100
+  max_backups: 7
+  max_age: 30
+
+# 监控配置
+monitor:
+  prometheus:
+    enabled: true
+    port: 9090
+
+# 缓存配置
+cache:
+  enabled: true
+  default_expiration: 3600  # 1小时
+
+# 限流配置
+rate_limit:
+  enabled: true
+  requests_per_minute: 60

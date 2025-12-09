@@ -5,7 +5,6 @@ import (
 	"ai-qa-system/internal/repository"
 	"ai-qa-system/pkg/ai"
 	"ai-qa-system/pkg/vector"
-	"context"
 	"fmt"
 	"log"
 	"strings"
@@ -101,6 +100,7 @@ func (s *QAService) processDocumentAsync(doc *model.Document) {
 
 		// 存储到向量数据库
 		vectorID, err := s.vectorStore.Store(doc.ID, chunk, embedding, i)
+		_ = vectorID // 避免未使用变量错误
 		if err != nil {
 			log.Printf("Failed to store vector for chunk %d: %v", i, err)
 			continue

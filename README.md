@@ -1,5 +1,11 @@
 # AI智能问答系统 (AI-QA-System)
 
+![Go Version](https://img.shields.io/badge/Go-1.21+-00ADD8?logo=go)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![GitHub Issues](https://img.shields.io/github/issues/your-username/ai-qa-system)
+![GitHub Forks](https://img.shields.io/github/forks/your-username/ai-qa-system)
+![GitHub Stars](https://img.shields.io/github/stars/your-username/ai-qa-system)
+
 一个基于Golang开发的分布式AI智能问答系统，集成RAG技术和大语言模型，提供高性能的智能问答服务。
 
 ## 技术栈
